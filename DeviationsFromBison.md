@@ -1,3 +1,22 @@
+## Lex Patterns
+
+The Jisonlex pattern format is in most respects a superset of Flex’ format, with one exception:
+
+### Retraction: Quoting Literals
+
+Exact string patterns must be placed in quotes, e.g.:
+
+Bad: `[0-9]+zomg`  
+Good: `[0-9]+"zomg"`
+
+### Additions
+
+Because Jison uses JavaScript’s regular expression engine, it is possible to use some metacharacters that are not present in Flex patterns.
+
+#### Negative Lookahead
+
+Flex patterns support lookahead using `/`, Jison adds negative lookaheads using `/!`.
+
 ## Semantic Actions
 
 Actions should contain JavaScript instead of C, naturally.
