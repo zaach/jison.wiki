@@ -4,19 +4,7 @@ Actions should contain JavaScript instead of C, naturally.
 
 ### Braces
 
-If the action contains a brace character, use double braces around it:
-```
-nonterminal
-    : TOKEN
-        {{ $$ = '}'; }}
-```
-
-This also works:
-```
-nonterminal
-    : TOKEN
-        %{ $$ = '}'; %}
-```
+As of Jison v0.2.8, you no longer need to use double braces.
 
 ### Accessing values and location information
 
