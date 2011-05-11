@@ -15,7 +15,15 @@ Because Jison uses JavaScript’s regular expression engine, it is possible to u
 
 #### Negative Lookahead
 
-Flex patterns support lookahead using `/`, Jison adds negative lookaheads using `/!`.
+Flex patterns support lookahead using `/`, Jison adds negative lookahead using `/!`.
+
+#### Advanced Grouping Options
+
+Jison supports as advanced grouping options
+
+  * non-grouping brackets `(?:PATTERN)`,
+  * positive lookahead `(?=PATTERN)` and
+  * negative lookahead `(?!PATTERN)`.
 
 ## Semantic Actions
 
