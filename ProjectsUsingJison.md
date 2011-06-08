@@ -5,3 +5,4 @@
 * [jsonlint](http://github.com/zaach/jsonlint) - Check your JSON on the command-line or on a web page.
 * [Orderly.js](http://github.com/zaach/orderly.js)
 * [Tagmata](http://www.tagmata.info/development/info/TPL)
+* [JSHC](https://github.com/evilcandybag/JSHC) - Haskell implementation in JavaScript
