@@ -7,3 +7,4 @@
 * [Tagmata](http://www.tagmata.info/development/info/TPL)
 * [JSHC](https://github.com/evilcandybag/JSHC) - Haskell implementation in JavaScript
 * [ngn/apl](https://github.com/ngn/apl#readme) - an APL interpreter in CoffeeScript
+* [contextfree.js](http://github.com/alpicola/contextfree.js)
