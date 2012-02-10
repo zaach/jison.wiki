@@ -11,4 +11,4 @@
 * [Slogo](http://hansineffect.github.com/Slogo/) - a multi-agent programmable modeling environment for WebGL
 * [Karel Online](http://acm.ags.up.mx/karel/) - A web version of Karel, a didactic programming language where you program a robot
 * [Roy](http://roy.brianmckenna.org/) - small functional language that compiles to JavaScript
-* [EventSource](https://github.com/aslakhellesoy/eventsource-node) An EventSource client for Node.js
+* [EventSource](https://github.com/aslakhellesoy/eventsource-node) - an EventSource client for Node.js
