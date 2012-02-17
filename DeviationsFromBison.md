@@ -1,13 +1,8 @@
 ## Lex Patterns
 
-The Jisonlex pattern format is in most respects a superset of Flex’ format, with one exception:
+### Longest rule matching
 
-### Retraction: Quoting Literals
-
-Exact string patterns must be placed in quotes, e.g.:
-
-Bad: `[0-9]+zomg`  
-Good: `[0-9]+"zomg"`
+The lexer will use the first rule that matches the input string unless you use `%options flex`, in which case it will use the rule with the longest match.
 
 ### Additions
 
@@ -32,6 +27,15 @@ Actions should contain JavaScript instead of C, naturally.
 ### Braces
 
 As of Jison v0.2.8, you no longer need to use double braces.
+
+### Short-hand syntax
+
+There is a short-hand arrow syntax:
+```
+ exp:    ...
+         | '(' exp ')' -> $2
+         | exp '+' exp -> $1 + $3
+```
 
 ### Accessing values and location information
 
@@ -62,3 +66,7 @@ This also works for accessing location information:
          | '(' exp ')'
              { @$ = @exp; /* instead of @$ = $2 */ }
 ```
+
+## Extended BNF
+
+Jison now supports EBNF syntax, showcased [here](https://gist.github.com/1659274).
