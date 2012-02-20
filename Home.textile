@@ -1,2 +1,2 @@
-* [[Deviations from Bison|DeviationsFromBison]]
+* [[Deviations from Flex/Bison|Deviations From Flex/Bison]]
 * [[Projects using Jison|ProjectsUsingJison]]
