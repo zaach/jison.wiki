@@ -20,6 +20,11 @@ Jison supports as advanced grouping options
   * positive lookahead `(?=PATTERN)` and
   * negative lookahead `(?!PATTERN)`.
 
+#### Jison does not allows
+
+  * yyless(), yymore()
+  * does not allows block conditional statements, e.g. `if (/* ... */) { /* ... */ }`
+
 ## Semantic Actions
 
 Actions should contain JavaScript instead of C, naturally.
