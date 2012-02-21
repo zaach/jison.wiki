@@ -1,5 +1,9 @@
 ## Lex Patterns
 
+### Literal tokens
+
+Notice that token `"foo"` will match whole word only, while `("foo")` will match `foo` anywhere. See [issue #63](https://github.com/zaach/jison/issues/63)
+
 ### Longest rule matching
 
 The lexer will use the first rule that matches the input string unless you use `%options flex`, in which case it will use the rule with the longest match.
@@ -23,7 +27,7 @@ Jison supports as advanced grouping options
 #### Jison does not allows
 
   * yyless(), yymore()
-  * does not allows block conditional statements, e.g. `if (/* ... */) { /* ... */ }`
+  * block conditional statements, e.g. `if (/* ... */) { /* ... */ }`
 
 ## Semantic Actions
 
