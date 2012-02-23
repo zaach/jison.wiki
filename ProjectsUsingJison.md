@@ -12,3 +12,4 @@
 * [Karel Online](http://acm.ags.up.mx/karel/) - A web version of Karel, a didactic programming language where you program a robot
 * [Roy](http://roy.brianmckenna.org/) - small functional language that compiles to JavaScript
 * [EventSource](https://github.com/aslakhellesoy/eventsource-node) - an EventSource client for Node.js
+* [Serenade.js](https://github.com/elabs/serenade.js) - client side js library with views compiled using Jison
