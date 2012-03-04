@@ -32,7 +32,7 @@ Jison supports as advanced grouping options
 
 Within **lexer** actions use `%{ ... %}` delimiters if you want to use block-style statements, e.g.:
 
-``` 
+``` plain
 .*  %{
   if (true) {
     console.log('test');
@@ -43,7 +43,7 @@ Within **lexer** actions use `%{ ... %}` delimiters if you want to use block-sty
 
 Within **parser** actions use `{{ .. }}` delimiters for the same purpose:
 
-```
+``` plain
 test
   : STRING EOF  {{
     if (true) {
