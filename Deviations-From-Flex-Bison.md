@@ -27,7 +27,35 @@ Jison supports as advanced grouping options
 #### Jison does not allows
 
   * yyless(), yymore()
-  * block conditional statements, e.g. `if (/* ... */) { /* ... */ }`
+
+#### Braces in actions
+
+Within **lexer** actions use `%{ ... %}` delimiters if you want to use block-style statements, e.g.:
+
+``` 
+.*  %{
+  if (true) {
+    console.log('test');
+  }
+  // ...
+%}
+```
+
+Within **parser** actions use `{{ .. }}` delimiters for the same purpose:
+
+```
+test
+  : STRING EOF  {{
+    if (true) {
+      console.log('test');
+    }
+    // ...
+    return $1;
+  }}
+  ;
+```
+
+See [issue #85](https://github.com/zaach/jison/issues/85)
 
 ## Semantic Actions
 
