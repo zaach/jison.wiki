@@ -24,9 +24,10 @@ Jison supports as advanced grouping options
   * positive lookahead `(?=PATTERN)` and
   * negative lookahead `(?!PATTERN)`.
 
-#### Jison does not allows
+#### yymore, yyless, etc...
 
-  * yyless(), yymore()
+  * `yymore()` -> `this.more()` (See: [example as "test more()"](https://github.com/zaach/jison/blob/master/tests/lexer/regexplexer.js#L237))
+  * `yyless()` not yet implemented (See: [issue #84](https://github.com/zaach/jison/issues/84))
 
 #### Braces in actions
 
