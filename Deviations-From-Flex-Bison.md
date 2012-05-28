@@ -26,7 +26,7 @@ Jison supports as advanced grouping options
 
 #### yymore, yyless, etc...
 
-  * `yymore()` -> `this.more()` (See: [example as "test more()"](https://github.com/zaach/jison/blob/master/tests/lexer/regexplexer.js#L237))
+  * `yymore()` -> `this.more()` (See: [example as "test more()"](https://github.com/zaach/jison/blob/master/tests/lexer/regexplexer.js#L288))
   * `yyless()` not yet implemented (See: [issue #84](https://github.com/zaach/jison/issues/84))
 
 #### Braces in actions
