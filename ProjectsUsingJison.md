@@ -13,3 +13,4 @@
 * [Roy](http://roy.brianmckenna.org/) - small functional language that compiles to JavaScript
 * [EventSource](https://github.com/aslakhellesoy/eventsource-node) - an EventSource client for Node.js
 * [Serenade.js](https://github.com/elabs/serenade.js) - client side js library with views compiled using Jison
+* [NDoc](https://github.com/nodeca/ndoc) - JavaScript documentation generator inspired by PDoc, with some extensions
