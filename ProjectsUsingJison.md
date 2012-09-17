@@ -14,3 +14,4 @@
 * [EventSource](https://github.com/aslakhellesoy/eventsource-node) - an EventSource client for Node.js
 * [Serenade.js](https://github.com/elabs/serenade.js) - client side js library with views compiled using Jison
 * [NDoc](https://github.com/nodeca/ndoc) - JavaScript documentation generator inspired by PDoc, with some extensions
+* [proto2json](https://github.com/Sannis/node-proto2json) - Google Protocol Buffers .proto files to JSON converter
