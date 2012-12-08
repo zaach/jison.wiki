@@ -16,3 +16,4 @@
 * [NDoc](https://github.com/nodeca/ndoc) - JavaScript documentation generator inspired by PDoc, with some extensions
 * [proto2json](https://github.com/Sannis/node-proto2json) - Google Protocol Buffers .proto files to JSON converter
 * [hobbes](https://github.com/knuton/hobbes) - Interpreter for a subset of Java
+* [velocity.js](https://github.com/shepherdwind/velocity.js) - Velocity template implementation in JavaScript
