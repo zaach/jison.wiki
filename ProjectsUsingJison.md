@@ -16,5 +16,5 @@
 * [NDoc](https://github.com/nodeca/ndoc) - JavaScript documentation generator inspired by PDoc, with some extensions
 * [proto2json](https://github.com/Sannis/node-proto2json) - Google Protocol Buffers .proto files to JSON converter
 * [hobbes](https://github.com/knuton/hobbes) - Interpreter for a subset of Java
-* [velocity.js](https://github.com/shepherdwind/velocity.js) - Velocity template implementation in JavaScript
+* [velocity.js](http://git.shepherdwind.com/velocity.js/) - Velocity template implementation in JavaScript
 * [VexTab](http://vexflow.com/vextab/tutorial.html) - A language for writing guitar tablature and music notation. Converted the original hand-rolled parser to Jison, and we now have something that is smaller, faster, and easier to maintain.
