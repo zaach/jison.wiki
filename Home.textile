@@ -1,2 +1,4 @@
 * [[Deviations from Flex/Bison|Deviations From Flex/Bison]]
 * [[Projects using Jison|ProjectsUsingJison]]
+
+An example lexer / grammar file with all kinds of notes on advanced options can be found at "https://gist.github.com/GerHobbelt/6400988":https://gist.github.com/GerHobbelt/6400988
