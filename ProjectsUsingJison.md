@@ -22,3 +22,4 @@
 * [tablequeryjs](https://github.com/asimihsan/tablequeryjs) - Use textual queries to filter tables.
 * [cssparser.js](https://github.com/cwdoh/cssparser.js) - A parser that generates json matched with source css structure. ([project page](http://cwdoh.github.io/cssparser.js/))
 * [Byens Puls](http://jiekebo.github.io/ByensPuls) - Using Jison to parse custom data format and display train locations in capital region of Denmark. ([project page](https://github.com/jiekebo/ByensPuls))
+* [TruthMachine](http://truthmachine.arr.gr/) - An on-line [open-source](https://github.com/shevron/truthmachine) Sentential Logic truth table generator, includes a Jison based parser for Sentential Logic sentences.
