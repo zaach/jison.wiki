@@ -105,6 +105,15 @@ This also works for accessing location information:
              { @$ = @exp; /* instead of @$ = $2 */ }
 ```
 
+Another way to resolve ambiguity would be to use aliases in square brackets, for example:
+
+```
+ exp:    ...
+         | exp[left] '+' exp[right]
+             { $$ = $left + $right; }
+```
+
+
 ## Extended BNF
 
 Jison now supports EBNF syntax, showcased [here](https://gist.github.com/1659274).
