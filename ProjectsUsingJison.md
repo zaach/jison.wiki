@@ -27,4 +27,4 @@
 * [jsav-asu-import](http://vkaravir.github.io/jsav-asu-import/) Using Jison to parse the AnimalScript algorithm visualisation language. ([project page](https://github.com/vkaravir/jsav-asu-import))
 * [node-puppetdbquery](https://github.com/dalen/node-puppetdbquery) Simple query language parser for PuppetDB.
 * [Alasql](https://github.com/agershun/alasql) - JavaScript in-memory SQL database (for SQL parser)
-* [Calc](http://petermoresi.github.io/Calc/) - Spreadsheet API for HTML5
+* [Calc](http://calc-js.github.io/Calc/) - Spreadsheet API for HTML5
