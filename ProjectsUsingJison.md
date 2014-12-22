@@ -28,3 +28,4 @@
 * [node-puppetdbquery](https://github.com/dalen/node-puppetdbquery) Simple query language parser for PuppetDB.
 * [Alasql](https://github.com/agershun/alasql) - JavaScript in-memory SQL database (for SQL parser)
 * [Workbooks](http://org-office.github.io/workbooks/) - Spreadsheet API for the DOM
+* [bitcoin-script](https://github.com/crm416/script) - JavaScript implementation of Bitcoin's scripting language
