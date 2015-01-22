@@ -29,3 +29,4 @@
 * [Alasql](https://github.com/agershun/alasql) - JavaScript in-memory SQL database (for SQL parser)
 * [Workbooks](http://org-office.github.io/workbooks/) - Spreadsheet API for the DOM
 * [bitcoin-script](https://github.com/crm416/script) - JavaScript implementation of Bitcoin's scripting language
+* [smarty4Js](https://github.com/zoumiaojiang/smarty4Js) - a JavaScript template engine most like smarty
