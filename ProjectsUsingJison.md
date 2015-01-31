@@ -30,3 +30,4 @@
 * [Workbooks](http://org-office.github.io/workbooks/) - Spreadsheet API for the DOM
 * [bitcoin-script](https://github.com/crm416/script) - JavaScript implementation of Bitcoin's scripting language
 * [smarty4Js](https://github.com/zoumiaojiang/smarty4Js) - a JavaScript template engine most like smarty
+* [SQLidx](https://github.com/agershun/sqlidx) - WebSQL shim over IndexedDB SQL parser
