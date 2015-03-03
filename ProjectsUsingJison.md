@@ -31,3 +31,4 @@
 * [bitcoin-script](https://github.com/crm416/script) - JavaScript implementation of Bitcoin's scripting language
 * [smarty4Js](https://github.com/zoumiaojiang/smarty4Js) - a JavaScript template engine most like smarty
 * [WebSQLShim](https://github.com/agershun/WebSQLShim) - SQLite SQL parser for WebSQL shim over IndexedDB 
+* [FOLProof](http://cdibbs.github.io/folproof/) - First-Order Logic proof language
