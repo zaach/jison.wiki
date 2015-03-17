@@ -32,3 +32,4 @@
 * [smarty4Js](https://github.com/zoumiaojiang/smarty4Js) - a JavaScript template engine most like smarty
 * [WebSQLShim](https://github.com/agershun/WebSQLShim) - SQLite SQL parser for WebSQL shim over IndexedDB 
 * [FOLProof](http://cdibbs.github.io/folproof/) - First-Order Logic proof language
+* [jKIF](https://github.com/Cfeusier/jkif) - a complete SUO-KIF to JavaScript parser, a JavaScript API for querying and manipulating SUO-KIF, and an integrated tool-set for machine inference over SUO-KIF via JavaScript libraries
