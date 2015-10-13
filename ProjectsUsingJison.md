@@ -35,3 +35,4 @@
 * [FOLProof](http://cdibbs.github.io/folproof/) - First-Order Logic proof language
 * [jKif Parser](https://github.com/jkif/parser) - a complete SUO-KIF to JavaScript parser and JavaScript API for querying and manipulating SUO-KIF
 * [jQuery Calx](https://github.com/xsanisty/jquery-calx) - a jQuery plugin for creating formula-based calculation form
+* [jisonify](https://github.com/schmich/jisonify) - A Browserify transform for Jison parsers
