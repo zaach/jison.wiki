@@ -265,6 +265,18 @@ test
 >              { $$ = $exp1 + $exp3 /* 3? Are we sure about this? */; }
 > ```
 > 
+> If you wonder, [RTFC: vanilla](https://github.com/zaach/jison/blob/master/lib/jison.js#L279) vs. [RTFC: GerHobbelt](https://github.com/GerHobbelt/jison/blob/master/lib/jison.js#L385)
+>
+> 
+> ---
+> 
+>
+> #### WARNING: vanilla zaach/jison doesn't behave the same when it comes to mixing aliases and nonterminal names.
+>
+> The section currently describes the GerHobbelt fork. With vanilla zaach/jison the safe rule of thumb here is that when you specify an *alias* for a nonterminal, then you SHOULD NOT USE the nonterminal name itself any more in your action code.
+>
+> RTFC to compare and check each's behaviour here: [vanilla](https://github.com/zaach/jison/blob/master/lib/jison.js#L279) vs. [GerHobbelt](https://github.com/GerHobbelt/jison/blob/master/lib/jison.js#L385) 
+>
 
 
 
