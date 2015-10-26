@@ -290,12 +290,13 @@ Jison now supports EBNF syntax, showcased [here](https://gist.github.com/1659274
 
 
 
-## Extended BNF
+## Extended BNF: how it works and what to keep in mind when using this
 
-Jison now supports EBNF syntax, showcased [here](https://gist.github.com/1659274).
+EBNF is accepted by the jison grammar engine and transposed to a *BNF* grammar using equivalence transforms for each of the EBNF `*`, `+`, `?` and `(...)` operators.
 
 
-For groups the following treatment must be kept in mind:
+
+For these EBNF wildcards & groups the following treatment must be kept in mind:
 
 - Only the outermost wild-carded group's label or index is addressable in your action. That group
   is translated to a single nonterminal, e.g.
