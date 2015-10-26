@@ -7,6 +7,15 @@
 
 ### Literal tokens
 
+>
+> #### WARNING: vanilla zaach/jison has 'easy keyword' support turned *on* all the time
+>
+> The section currently describes the GerHobbelt fork which has the `%options easy_keyword_rules` feature while vanilla jison has not (at least not a pullreq for this is posted by me (@GerHobbelt) and accepted.
+>
+> Hence vanilla jison will work as if you *implicitly* specified `%options easy_keyword_rules` in every lexer of yours.
+>
+
+
 When the lexer 'easy keyword' option has been turned on in your lexer file / section using 
 
 ```
