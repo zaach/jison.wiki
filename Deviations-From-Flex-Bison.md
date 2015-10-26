@@ -1,20 +1,62 @@
+
+
+
 ## Lex Patterns
+
+
 
 ### Literal tokens
 
-Notice that token `"foo"` will match whole word only, while `("foo")` will match `foo` anywhere. See [issue #63](https://github.com/zaach/jison/issues/63)
+When the lexer 'easy keyword' option has been turned on in your lexer file / section using 
+
+```
+%options easy_keyword_rules
+```
+
+you will notice that token `"foo"` will match whole word only, while `("foo")` will match `foo` anywhere unless. 
+
+See [issue #63](https://github.com/zaach/jison/issues/63) and [GHO commit 64759c43](https://github.com/GerHobbelt/jison/commit/64759c4362af04f63e980764e322ddca279737a5).
+
+
+
+>
+> #### Under THe Hood
+>
+> Technically what happens is that `%options easy_keyword_rules` turns on lexer rule inspection and where it recognizes that
+> a rule *ends* with a literal character, then the regex *word edge* `\\b` check is appended to the lexer regex for the given rule.
+>
+
+
+
 
 ### Longest rule matching
 
 The lexer will use the first rule that matches the input string unless you use `%options flex`, in which case it will use the rule with the longest match.
 
+
+
+
 ### Additions
 
 Because Jison uses JavaScript’s regular expression engine, it is possible to use some metacharacters that are not present in Flex patterns.
 
+See for a full list of available regex metacharacters the MDN documentation: [Using Special Characters](https://developer.mozilla.org/en/docs/Web/JavaScript/Guide/Regular_Expressions#Using_special_characters)
+
+
+
+
 #### Negative Lookahead
 
 Flex patterns support lookahead using `/`, Jison adds negative lookahead using `/!`.
+
+>
+> ##### Under The Hood
+>
+> Technically what happens is that `/\<atom>` and `/!\<atom>` are 1:1 replaced by the regex expressions `(?=\<atom>)` and `(?!\<atom>)` respectively.
+>
+
+
+
 
 #### Advanced Grouping Options
 
@@ -24,10 +66,21 @@ Jison supports as advanced grouping options
   * positive lookahead `(?=PATTERN)` and
   * negative lookahead `(?!PATTERN)`.
 
+
+
 #### yymore, yyless, etc...
 
-  * `yymore()` -> `this.more()` (See: [example as "test more()"](https://github.com/zaach/jison/blob/master/tests/lexer/regexplexer.js#L288))
-  * `yyless()` -> `this.less()` not yet implemented (See: [example as "test less()"](https://github.com/zaach/jison/blob/master/tests/lexer/regexplexer.js#L720))
+The flex macros `yymore()` and `yyless` must be rewritten to use the Jison lexer's JavaScript API calls:
+
+  * `yymore()` -> `this.more()` 
+    (See: [flex manual](http://flex.sourceforge.net/manual/Actions.html#index-g_t_007c_002c-use-of-114) 
+    and the Jison [example as "test more()"](https://github.com/zaach/jison-lex/blob/master/tests/regexplexer.js#L288))
+  * `yyless()` -> `this.less()`
+    (See [flex manual](http://flex.sourceforge.net/manual/Actions.html#index-yyless_0028_0029-119)
+    and the Jison [example as "test less()"](https://github.com/zaach/jison-lex/blob/master/tests/regexplexer.js#L790))
+
+
+
 
 #### Braces in actions
 
@@ -42,7 +95,7 @@ Within **lexer** actions use `%{ ... %}` delimiters if you want to use block-sty
 %}
 ```
 
-Within **parser** actions use `{{ .. }}` delimiters for the same purpose:
+Within **parser** actions you may alternatively use `{{ .. }}` delimiters for the same purpose:
 
 ``` plain
 test
@@ -56,15 +109,40 @@ test
   ;
 ```
 
+though Jison also supports `%{ ... %}` multi-line action blocks in the *grammar* rules:
+
+``` plain
+test
+  : STRING EOF  %{
+    if (true) {
+      console.log('test');
+    }
+    // ...
+    return $1;
+  }%
+  ;
+```
+
 See [issue #85](https://github.com/zaach/jison/issues/85)
+
+
 
 ## Semantic Actions
 
 Actions should contain JavaScript instead of C, naturally.
 
+  
+
+
 ### Braces
 
-As of Jison v0.2.8, you no longer need to use double braces.
+As of Jison v0.2.8, you no longer need to use double braces `{{...}}` around grammar rule
+action code blocks.
+
+From now on, single braces `{...}` suffice.
+
+
+
 
 ### Short-hand syntax
 
@@ -75,29 +153,37 @@ There is a short-hand arrow syntax:
          | exp '+' exp -> $1 + $3
 ```
 
+
+
 ### Accessing values and location information
 
-Normally, you’d have to use the position of the corresponding nonterminal or terminal in the production, prefixed by a dollar sign $, e.g.:
+Normally, you’ld have to use the position of the corresponding nonterminal or terminal in the production, prefixed by a dollar sign $, e.g.:
+
 ```
  exp:    ...
          | '(' exp ')'
              { $$ = $2; }
 ```
+
 Now, you can also access the value by using the name of the nonterminal instead of its position, e.g.:
+
 ```
  exp:    ...
          | '(' exp ')'
              { $$ = $exp; }
 ```
+
 If the rule is ambiguous (the nonterminal appears more than once,) append a number to the end of the nonterminal name to disambiguate the desired value:
+
 ```
  exp:    ...
          | exp '+' exp
              { $$ = $exp1 + $exp2; }
 ```
+
 Association by name leads to a looser coupling (and is easier to grok.)
 
-This also works for accessing location information:
+This also works for accessing location information (compare with the [Bison manual on Named references](http://www.gnu.org/software/bison/manual/html_node/Named-References.html#Named-References) and their [Actions and Locations](http://www.gnu.org/software/bison/manual/html_node/Actions-and-Locations.html#Actions-and-Locations) section):
 
 ```
  exp:    ...
@@ -105,13 +191,66 @@ This also works for accessing location information:
              { @$ = @exp; /* instead of @$ = $2 */ }
 ```
 
-Another way to resolve ambiguity would be to use aliases in square brackets, for example:
+Another way to resolve ambiguity would be to use *aliases* in square brackets, for example:
 
 ```
  exp:    ...
          | exp[left] '+' exp[right]
              { $$ = $left + $right; }
 ```
+
+
+
+#### Auto-numbered named accessors
+
+'Auto-numbering' means that the first occurrence of label (token name or alias) `nnn` will also be available as `nnn*1*`, and so on.
+
+In the section above you may have seen one example where the nonterminal *names* have been auto-numbered to provide unambiguous access to each:
+
+```
+ exp:    ...
+         | exp '+' exp
+             { $$ = $exp1 + $exp2; }
+```
+
+Note that in every Jison rule production, all the nonterminal names *and* all the *aliases* are always also available in 'auto-numbered' form, 
+that is: when the same nonterminal name or alias occurs multiple times in the same rule, the action block can uniquely address a particular 
+nonterminal or alias by using the auto-numbered form.
+
+An example:
+
+``` plain
+test
+: subrule[alt] subrule[wicked_middle] subrule[alt] '?'[alt]
+%{
+    // These are all unambiguous and legal to address $1, $2, $3 and $4:
+    //
+    // $1 === $subrule1 === $alt1
+    // $1 === $alt  <-- first occurrence also registers the name itself!
+    // $2 === $subrule2 === $wicked_middle
+    // $3 === $subrule3 === $alt2
+    // $4 === $alt3
+    //
+    // @1 === @subrule1 === @alt1
+    // @1 === @alt  <-- first occurrence also registers the name itself!
+    // @2 === @subrule2 === @wicked_middle
+    // @3 === @subrule3 === @alt2
+    // @4 === @alt3
+%}
+```
+
+>
+> ##### Caveat Emptor 
+>
+> It doesn't say what'll happen if you go and game the system by using aliases with the same name as the nonterminals, e.g.
+>
+> ```
+> exp:    ...
+>          | exp[exp] '+' exp[exp]
+>              { $$ = $exp1 + $exp3 /* 3? Are we sure about this? */; }
+> ```
+> 
+
 
 
 ## Extended BNF
