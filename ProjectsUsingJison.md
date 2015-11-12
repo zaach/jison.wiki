@@ -30,7 +30,7 @@
 * [Alasql](https://github.com/agershun/alasql) - JavaScript SQL database
 * [Workbooks](http://org-office.github.io/workbooks/) - Spreadsheet API for the DOM
 * [bitcoin-script](https://github.com/crm416/script) - JavaScript implementation of Bitcoin's scripting language
-* [smarty4Js](https://github.com/zoumiaojiang/smarty4Js) - a JavaScript template engine most like smarty
+* [smarty4js](https://github.com/ecomfe/smarty4js) - a JavaScript template engine most like smarty
 * [WebSQLShim](https://github.com/agershun/WebSQLShim) - SQLite SQL parser for WebSQL shim over IndexedDB 
 * [FOLProof](http://cdibbs.github.io/folproof/) - First-Order Logic proof language
 * [jKif Parser](https://github.com/jkif/parser) - a complete SUO-KIF to JavaScript parser and JavaScript API for querying and manipulating SUO-KIF
