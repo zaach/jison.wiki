@@ -37,3 +37,4 @@
 * [jQuery Calx](https://github.com/xsanisty/jquery-calx) - a jQuery plugin for creating formula-based calculation form
 * [jisonify](https://github.com/schmich/jisonify) - A Browserify transform for Jison parsers
 * [Cor](https://github.com/yosbelms/cor) - The Language of the Web
+* [omnYbus](https://omnybus.com) - SaaS based Mobile Application Development Platform
