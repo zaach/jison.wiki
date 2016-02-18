@@ -343,7 +343,7 @@ For these EBNF wildcards & groups the following treatment must be kept in mind:
 
   You MAY nest these constructs.
 
-- The `(...)` group is also recognized (no wildcard operator there): it will be unrolled. Unless there's a label attacked to it. In that case it's rewritten.
+- The `(...)` group is also recognized (no wildcard operator there): it will be unrolled. Unless there's a label attached to it. In that case it's rewritten.
 
   Hence
 
