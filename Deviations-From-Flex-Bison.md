@@ -336,7 +336,7 @@ For these EBNF wildcards & groups the following treatment must be kept in mind:
   + GerHobbelt/jison analyzes your action code chunk and attempts to locate all your `$whatever` and `@whatever` references in there and barfs a hairball (i.e. fails at jison compile time) with a big fat error message if you do.
 
     >
-    > Do note that we are a little dumb scanner, so we *will* recognize those references even when they sit in a nice cozy **comment** in there!
+    > ~~Do note that we are a little dumb scanner, so we *will* recognize those references even when they sit in a nice cozy **comment** in there!~~ [Edit: not since GerHobbelt/jison@80b6de1d311778d2bdfd71a2c39db570049d092a -> GerHobbelt/jison@0.4.17-132 -- since then the action code macro expansion is smart enough to skip (almost all) strings and comments.]
     >
 
 - `(...)*`, `(...)+` and `(...)?` are the wildcarded ones and will be rewritten to equivalent BNF rules.
