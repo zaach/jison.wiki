@@ -38,3 +38,4 @@
 * [jisonify](https://github.com/schmich/jisonify) - A Browserify transform for Jison parsers
 * [Cor](https://github.com/yosbelms/cor) - The Language of the Web
 * [omnYbus](https://omnybus.com) - SaaS based Mobile Application Development Platform
+* [dbcrawler](https://www.npmjs.com/package/dbcrawler) - powerful sqldump module for mysql written in nodejs. 
