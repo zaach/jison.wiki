@@ -38,7 +38,7 @@ See [issue #63](https://github.com/zaach/jison/issues/63) and [GHO commit 64759c
 > #### Under The Hood
 >
 > Technically what happens is that `%options easy_keyword_rules` turns on lexer rule inspection and where it recognizes that
-> a rule *ends* with a literal character, then the regex *word edge* `\\b` check is appended to the lexer regex for the given rule.
+> a rule *ends* with a literal character, then the regex *word edge* `\b` check is appended to the lexer regex for the given rule.
 >
 
 
@@ -203,7 +203,7 @@ This also works for accessing location information (compare with the [Bison manu
 ```
  exp:    ...
          | '(' exp ')'
-             { @$ = @exp; /* instead of @$ = $2 */ }
+             { @$ = @exp; /* instead of @$ = @2 */ }
 ```
 
 Another way to resolve ambiguity would be to use *aliases* in square brackets, for example:
