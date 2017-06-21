@@ -265,7 +265,7 @@ test
 >              { $$ = $exp1 + $exp3 /* 3? Are we sure about this? */; }
 > ```
 > 
-> If you wonder, [RTFC: vanilla](https://github.com/zaach/jison/blob/master/lib/jison.js#L279) vs. [RTFC: GerHobbelt](https://github.com/GerHobbelt/jison/blob/master/lib/jison.js#L385)
+> If you wonder, [RTFC: vanilla](https://github.com/zaach/jison/blob/master/lib/jison.js#L279) vs. [RTFC: GerHobbelt](https://github.com/GerHobbelt/jison/blob/master/lib/jison.js#L1811)
 >
 > 
 > ---
