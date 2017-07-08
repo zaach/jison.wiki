@@ -10,6 +10,7 @@
 * [contextfree.js](http://github.com/alpicola/contextfree.js)
 * [Slogo](http://hansineffect.github.com/Slogo/) - a multi-agent programmable modeling environment for WebGL
 * [Karel Online](http://karel-lang.org/) - A web version of Karel, a didactic programming language where you program a robot
+* [Sylver](https://github.com/juliandavidmr/sylver) - A lightweight math library for JavaScript. It features a flexible expression parser comes with a large set of built-in functions and constants. Powerful and easy to use.
 * [Roy](http://roy.brianmckenna.org/) - small functional language that compiles to JavaScript
 * [EventSource](https://github.com/aslakhellesoy/eventsource-node) - an EventSource client for Node.js
 * [Serenade.js](https://github.com/elabs/serenade.js) - client side js library with views compiled using Jison
