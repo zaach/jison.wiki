@@ -42,3 +42,4 @@
 * [dbcrawler](https://www.npmjs.com/package/dbcrawler) - powerful sqldump module for mysql written in nodejs. 
 * [qo-sql](https://github.com/timtian/qo-sql) - a simple way to query object/array with sql, it's will compile to lodash/underscore you can use it as babel-plugin or lib. different with other javascript sql lib is, as babel-plugin will compile to target code, qo-sql most like a compiler
 * [SQL Blockly App](https://github.com/SPE-Systemhaus/blockly-sql-app) - A SQL [Blockly](https://github.com/google/blockly) Workspace
+* [HUE](https://github.com/cloudera/hue) - Jison is used to generate the autocompleter for the Impala and Hive SQL Editors
