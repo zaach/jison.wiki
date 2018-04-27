@@ -45,3 +45,4 @@
 * [SQL Blockly App](https://github.com/SPE-Systemhaus/blockly-sql-app) - A SQL [Blockly](https://github.com/google/blockly) Workspace
 * [HUE](https://github.com/cloudera/hue) - Jison is used to generate the autocompleter for the Impala and Hive SQL Editors
 * [language-jison](https://github.com/cdibbs/language-jison) - A Jison syntax highlighter for the Atom editor.
+* [ecma262-jison](https://github.com/w-y/ecma262-jison) - ECMAScript and JSX parser in js and Jison.
