@@ -46,3 +46,4 @@
 * [HUE](https://github.com/cloudera/hue) - Jison is used to generate the autocompleter for the Impala and Hive SQL Editors
 * [language-jison](https://github.com/cdibbs/language-jison) - A Jison syntax highlighter for the Atom editor.
 * [ecma262-jison](https://github.com/w-y/ecma262-jison) - ECMAScript and JSX parser in js and Jison.
+* [OCL.js](https://github.com/SteKoe/ocl.js) - OCL engine in JS using Jison as parser generator.
