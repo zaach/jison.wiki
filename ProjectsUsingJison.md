@@ -48,3 +48,4 @@
 * [ecma262-jison](https://github.com/w-y/ecma262-jison) - ECMAScript and JSX parser in js and Jison.
 * [OCL.js](https://github.com/SteKoe/ocl.js) - OCL engine in JS using Jison as parser generator.
 * [COStreamJS](https://github.com/DML308/COStreamJS) - A Dataflow Programing Launguage
+* [Imba](https://imba.io) - Intuitive and powerful language for building web apps that fly.
