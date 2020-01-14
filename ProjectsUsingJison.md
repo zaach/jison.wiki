@@ -49,3 +49,4 @@
 * [OCL.js](https://github.com/SteKoe/ocl.js) - OCL engine in JS using Jison as parser generator.
 * [COStreamJS](https://github.com/DML308/COStreamJS) - A Dataflow Programing Launguage
 * [Imba](https://imba.io) - Intuitive and powerful language for building web apps that fly.
+* [handsontable/formula-parser](https://github.com/handsontable/formula-parser) - Excel like formula-parser (used in HandsOnTable)
