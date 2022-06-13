@@ -52,3 +52,5 @@
 * [handsontable/formula-parser](https://github.com/handsontable/formula-parser) - Excel like formula-parser (used in HandsOnTable)
 * [nomnoml](http://www.nomnoml.com) - A tool for drawing UML diagrams based on a simple syntax.
 * [React Query Builder](https://react-querybuilder.js.org/) - Jison is used to generate a SQL parser which facilitates the conversion of SQL strings to structured queries (try "Load from SQL" in the [demo](https://react-querybuilder.js.org/react-querybuilder/)).
+* [jison2dart](https://github.com/rikulo/jison2dart) - using Jison to generate parser in [Dart](https://github.com/dart-lang)
+* [Keikai](https://keikai.io) - using Jison to parse Excel formulas.
