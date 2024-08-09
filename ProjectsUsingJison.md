@@ -54,3 +54,4 @@
 * [React Query Builder](https://react-querybuilder.js.org/) - Jison is used to generate a SQL parser which facilitates the conversion of SQL strings to structured queries (try "Load from SQL" in the [demo](https://react-querybuilder.js.org/react-querybuilder/)).
 * [jison2dart](https://github.com/rikulo/jison2dart) - using Jison to generate parser in [Dart](https://github.com/dart-lang)
 * [Keikai](https://keikai.io) - using Jison to parse Excel formulas.
+* [@khanacademy/kas](https://github.com/Khan/perseus/tree/main/packages/kas) - Jison is used to parse math expressions
